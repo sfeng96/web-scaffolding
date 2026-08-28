@@ -36,7 +36,7 @@
         <dependency>
             <groupId>org.mariadb</groupId>
             <artifactId>r2dbc-mariadb</artifactId>
-            <version>1.0.3</version>
+            <version>1.4.1</version>
         </dependency>
 
 
